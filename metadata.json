@@ -1,0 +1,5 @@
+{
+  "name": "Ford-Johnson Visualizer",
+  "description": "An educational tool to visualize the Merge-Insertion (Ford-Johnson) sorting algorithm, demonstrating pairing, Jacobsthal sequence ordering, and binary insertion logic.",
+  "requestFramePermissions": []
+}
